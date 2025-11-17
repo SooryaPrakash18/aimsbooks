@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | JETCET Journal</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="faq.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <img src="logo.jpg" alt="JECET Logo" style="height: 75px; margin-right: 5px;">
+            <a class="navbar-brand" href="index.php">
+                <span style="font-weight: 700;">JETCET</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.php">
+                            <i class="fas fa-home me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle me-1"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="board.html">
+                            <i class="fas fa-users me-1"></i>Editorial Board
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="author.html">
+                            <i class="fas fa-pen me-1"></i>For Authors
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="issue.php">
+                            <i class="fas fa-newspaper me-1"></i>Current Issue
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="archieve.html">
+                            <i class="fas fa-archive me-1"></i>Archive
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="faq.html">
+                            <i class="fas fa-question-circle me-1"></i>FAQs
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.php">
+                            <i class="fas fa-envelope me-1"></i>Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="faq-hero">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Frequently Asked Questions</h1>
+            <p class="lead">Find comprehensive answers about JETCET journal submissions, review process, and publications</p>
+            <!-- <div class="mt-4">
+                <a href="#general" class="btn btn-outline-light me-2">General</a>
+                <a href="#submission" class="btn btn-outline-light me-2">Submission</a>
+                <a href="#review" class="btn btn-outline-light me-2">Review</a>
+                <a href="#publication" class="btn btn-outline-light">Publication</a>
+            </div> -->
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <!-- Search Box -->
+                <div class="card mb-4 shadow-sm border-0">
+                    <div class="card-body p-4">
+                        <h5 class="card-title mb-3">Search our FAQs</h5>
+                        <div class="input-group">
+                            <input type="text" class="form-control form-control-lg" placeholder="Type your question...">
+                            <button class="btn btn-primary" type="button">
+                                <i class="fas fa-search me-1"></i> Search
+                            </button>
+                        </div>
+                        <div class="mt-2">
+                            <small class="text-muted">Popular searches: <a href="#submission-fee" class="text-decoration-none">submission fee</a>, <a href="#review-time" class="text-decoration-none">review time</a>, <a href="#open-access" class="text-decoration-none">open access</a></small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Accordion -->
+                <div class="accordion" id="faqAccordion">
+                    <!-- General Questions -->
+                    <div class="accordion-item mb-3 shadow-sm border-0 rounded" id="general">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-light text-primary fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGeneral" aria-expanded="true">
+                                <i class="fas fa-question-circle me-2"></i> General Information
+                            </button>
+                        </h2>
+                        <div id="collapseGeneral" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question" id="journal-scope">What is the scope of JETCET journal?</h5>
+                                    <p class="faq-answer">The Journal of Emerging Technologies and Computer Engineering (JETCET) publishes original research articles, comprehensive reviews, and case studies in all areas of computer engineering and emerging technologies. Our scope includes but is not limited to:</p>
+                                    <ul>
+                                        <li>Artificial Intelligence and Machine Learning</li>
+                                        <li>Cloud Computing and Distributed Systems</li>
+                                        <li>Cybersecurity and Cryptography</li>
+                                        <li>Data Science and Big Data Analytics</li>
+                                        <li>Internet of Things (IoT) and Embedded Systems</li>
+                                        <li>Computer Networks and Wireless Communications</li>
+                                        <li>Software Engineering and Architecture</li>
+                                    </ul>
+                                </div>
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">How often is JETCET published?</h5>
+                                    <p class="faq-answer">JETCET is published quarterly with issues released in:</p>
+                                    <ul>
+                                        <li>March (Spring Issue)</li>
+                                        <li>June (Summer Issue)</li>
+                                        <li>September (Fall Issue)</li>
+                                        <li>December (Winter Issue)</li>
+                                    </ul>
+                                    <p>We occasionally publish special issues focused on emerging topics in computer engineering. Announcements for special issues are made at least 6 months in advance.</p>
+                                </div>
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">Is JETCET a peer-reviewed journal?</h5>
+                                    <p class="faq-answer">Yes, JETCET employs a rigorous double-blind peer review process:</p>
+                                    <ol>
+                                        <li>Initial editorial review (1-2 weeks)</li>
+                                        <li>Assignment to at least two independent reviewers</li>
+                                        <li>Review period (4-6 weeks)</li>
+                                        <li>Editorial decision based on reviewer recommendations</li>
+                                        <li>Revision period if required</li>
+                                        <li>Final acceptance decision</li>
+                                    </ol>
+                                    <p>The entire process typically takes 8-12 weeks from submission to final decision.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <h5 class="faq-question">What is the journal's impact factor?</h5>
+                                    <p class="faq-answer">JETCET is currently under evaluation for its first impact factor. As a newly indexed journal, we expect to receive our first official impact factor in the coming year. Our preliminary citation metrics indicate strong engagement from the computer engineering research community.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Submission Questions -->
+                    <div class="accordion-item mb-3 shadow-sm border-0 rounded" id="submission">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-light text-primary fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSubmission">
+                                <i class="fas fa-upload me-2"></i> Manuscript Submission
+                            </button>
+                        </h2>
+                        <div id="collapseSubmission" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">How do I submit a manuscript to JETCET?</h5>
+                                    <p class="faq-answer">All submissions must be made through our online submission system:</p>
+                                    <ol>
+                                        <li>Create an account in our <a href="submit.php" class="text-primary">manuscript submission portal</a></li>
+                                        <li>Complete the submission checklist</li>
+                                        <li>Upload your manuscript file (Word or LaTeX format)</li>
+                                        <li>Upload supplementary materials (figures, datasets, etc.)</li>
+                                        <li>Provide all author information and affiliations</li>
+                                        <li>Suggest potential reviewers (optional)</li>
+                                        <li>Submit your manuscript</li>
+                                    </ol>
+                                    <p>You will receive a confirmation email with your manuscript ID upon successful submission.</p>
+                                </div>
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">What is the required format for submissions?</h5>
+                                    <p class="faq-answer">JETCET requires manuscripts to adhere to the following format:</p>
+                                    <table class="table table-bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>Element</th>
+                                                <th>Requirement</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>File Format</td>
+                                                <td>Word (.docx) or LaTeX (with PDF)</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Page Layout</td>
+                                                <td>Letter size (8.5" x 11"), 1" margins</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Font</td>
+                                                <td>Times New Roman, 12pt</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Spacing</td>
+                                                <td>Double-spaced</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Length</td>
+                                                <td>Research articles: 6,000-8,000 words</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Abstract</td>
+                                                <td>Structured (Purpose, Methods, Results, Conclusion)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <p>Please see our complete <a href="author.html" class="text-primary">author guidelines</a> for detailed requirements.</p>
+                                </div>
+                                <div class="faq-item mb-4" id="submission-fee">
+                                    <h5 class="faq-question">Is there a submission fee?</h5>
+                                    <p class="faq-answer">JETCET does not charge any fees for manuscript submission. However, if your article is accepted for publication, the following fees may apply:</p>
+                                    <ul>
+                                        <li><strong>Standard Publication:</strong> Free of charge</li>
+                                        <li><strong>Open Access Publication:</strong> $800 (waivers available for authors from low-income countries)</li>
+                                        <li><strong>Color Figures:</strong> $50 per color figure (optional)</li>
+                                        <li><strong>Expedited Review:</strong> $200 (optional, guarantees first decision within 4 weeks)</li>
+                                    </ul>
+                                </div>
+                                <div class="faq-item">
+                                    <h5 class="faq-question">Can I submit a paper that's under review elsewhere?</h5>
+                                    <p class="faq-answer">No, JETCET does not accept manuscripts that are currently under review at another journal. This constitutes duplicate submission and violates publishing ethics. However, you may submit to JETCET if:</p>
+                                    <ul>
+                                        <li>The manuscript was previously rejected by another journal</li>
+                                        <li>You have formally withdrawn the manuscript from the other journal</li>
+                                        <li>You are submitting a significantly expanded version of a conference paper</li>
+                                    </ul>
+                                    <p>In all cases, you must disclose any previous submissions in your cover letter.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review Process -->
+                    <div class="accordion-item mb-3 shadow-sm border-0 rounded" id="review">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-light text-primary fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReview">
+                                <i class="fas fa-clipboard-check me-2"></i> Review Process
+                            </button>
+                        </h2>
+                        <div id="collapseReview" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <div class="faq-item mb-4" id="review-time">
+                                    <h5 class="faq-question">How long does the review process take?</h5>
+                                    <p class="faq-answer">The JETCET review process follows this typical timeline:</p>
+                                    <div class="timeline">
+                                        <div class="timeline-item">
+                                            <div class="timeline-point"></div>
+                                            <div class="timeline-content">
+                                                <h6>Initial Screening</h6>
+                                                <p>1-2 weeks: Editors check for scope, format, and basic quality</p>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-point"></div>
+                                            <div class="timeline-content">
+                                                <h6>Reviewer Assignment</h6>
+                                                <p>1-2 weeks: Finding appropriate reviewers</p>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-point"></div>
+                                            <div class="timeline-content">
+                                                <h6>Peer Review</h6>
+                                                <p>4-6 weeks: Detailed evaluation by 2-3 experts</p>
+                                            </div>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <div class="timeline-point"></div>
+                                            <div class="timeline-content">
+                                                <h6>Editorial Decision</h6>
+                                                <p>1-2 weeks: Based on reviewer recommendations</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p>The complete process averages 8-12 weeks. You can check your manuscript status anytime in the submission system.</p>
+                                </div>
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">Can I suggest reviewers for my manuscript?</h5>
+                                    <p class="faq-answer">Yes, JETCET encourages authors to suggest potential reviewers during submission. However:</p>
+                                    <ul>
+                                        <li>Suggested reviewers must be experts in the field</li>
+                                        <li>They cannot be recent collaborators (within past 5 years)</li>
+                                        <li>They cannot be from the same institution</li>
+                                        <li>The editorial team makes final reviewer selections</li>
+                                    </ul>
+                                    <p>You may also indicate any researchers who should <strong>not</strong> review your manuscript, with a brief explanation.</p>
+                                </div>
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">What are the possible review decisions?</h5>
+                                    <p class="faq-answer">After review, your manuscript may receive one of these decisions:</p>
+                                    <div class="decision-cards">
+                                        <div class="decision-card accepted">
+                                            <h6>Accept as Is</h6>
+                                            <p>Rare - manuscript requires no changes</p>
+                                        </div>
+                                        <div class="decision-card minor">
+                                            <h6>Minor Revisions</h6>
+                                            <p>Accept after addressing specific concerns</p>
+                                        </div>
+                                        <div class="decision-card major">
+                                            <h6>Major Revisions</h6>
+                                            <p>Resubmit after substantial changes</p>
+                                        </div>
+                                        <div class="decision-card reject">
+                                            <h6>Reject</h6>
+                                            <p>Not suitable for publication</p>
+                                        </div>
+                                    </div>
+                                    <p>Approximately 65% of submissions receive "Revise" decisions, 25% are rejected, and 10% are accepted.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <h5 class="faq-question">How should I respond to reviewer comments?</h5>
+                                    <p class="faq-answer">When submitting a revised manuscript, include a detailed response to all reviewer comments:</p>
+                                    <ol>
+                                        <li>Thank the reviewers for their time and feedback</li>
+                                        <li>Address each comment point-by-point</li>
+                                        <li>Indicate exactly where changes were made (page/line numbers)</li>
+                                        <li>Provide scientific justification if you disagree with a comment</li>
+                                        <li>Highlight all changes in the revised manuscript</li>
+                                        <li>Submit within the requested timeframe (typically 2-3 months)</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Publication Questions -->
+                    <div class="accordion-item shadow-sm border-0 rounded" id="publication">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-light text-primary fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePublication">
+                                <i class="fas fa-book me-2"></i> Publication Policies
+                            </button>
+                        </h2>
+                        <div id="collapsePublication" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <div class="faq-item mb-4" id="open-access">
+                                    <h5 class="faq-question">Is JETCET an open access journal?</h5>
+                                    <p class="faq-answer">JETCET offers both traditional and open access publication options:</p>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="card h-100">
+                                                <div class="card-body">
+                                                    <h5 class="card-title text-center"><i class="fas fa-lock-open text-success me-2"></i>Open Access</h5>
+                                                    <ul>
+                                                        <li>Article freely available to all</li>
+                                                        <li>Authors retain copyright</li>
+                                                        <li>CC BY 4.0 license</li>
+                                                        <li>$800 publication fee</li>
+                                                        <li>Higher visibility and impact</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="card h-100">
+                                                <div class="card-body">
+                                                    <h5 class="card-title text-center"><i class="fas fa-lock text-primary me-2"></i>Traditional</h5>
+                                                    <ul>
+                                                        <li>Available to subscribers</li>
+                                                        <li>No publication fees</li>
+                                                        <li>Copyright transfer to publisher</li>
+                                                        <li>Embargo: 12 months</li>
+                                                        <li>Authors may self-archive</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="mt-3">Authors choose their preferred option during the submission process.</p>
+                                </div>
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">What is JETCET's policy on preprints?</h5>
+                                    <p class="faq-answer">JETCET encourages preprint sharing and has these policies:</p>
+                                    <ul>
+                                        <li>Preprints on arXiv, SSRN, etc. are permitted</li>
+                                        <li>Must disclose preprint status during submission</li>
+                                        <li>Preprint versions should cite the final published article</li>
+                                        <li>No restrictions on updating preprints after publication</li>
+                                        <li>Preprints don't count as prior publication</li>
+                                    </ul>
+                                    <p>We recommend using platforms that provide DOI registration for your preprints.</p>
+                                </div>
+                                <div class="faq-item mb-4">
+                                    <h5 class="faq-question">How can I access published articles?</h5>
+                                    <p class="faq-answer">JETCET articles are available through multiple channels:</p>
+                                    <div class="access-methods">
+                                        <div class="method">
+                                            <i class="fas fa-university"></i>
+                                            <span>Institutional Subscriptions</span>
+                                        </div>
+                                        <div class="method">
+                                            <i class="fas fa-user-graduate"></i>
+                                            <span>Individual Article Purchase</span>
+                                        </div>
+                                        <div class="method">
+                                            <i class="fas fa-lock-open"></i>
+                                            <span>Open Access Articles</span>
+                                        </div>
+                                        <div class="method">
+                                            <i class="fas fa-share-alt"></i>
+                                            <span>Author Shared Copies</span>
+                                        </div>
+                                    </div>
+                                    <p class="mt-3">Most universities and research institutions have subscriptions providing full access to JETCET content.</p>
+                                </div>
+                                <div class="faq-item">
+                                    <h5 class="faq-question">What are the copyright policies?</h5>
+                                    <p class="faq-answer">JETCET's copyright policies vary by publication option:</p>
+                                    <table class="table">
+                                        <thead>
+                                            <tr>
+                                                <th>Policy</th>
+                                                <th>Traditional</th>
+                                                <th>Open Access</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Copyright Holder</td>
+                                                <td>Publisher</td>
+                                                <td>Author(s)</td>
+                                            </tr>
+                                            <tr>
+                                                <td>License</td>
+                                                <td>All Rights Reserved</td>
+                                                <td>CC BY 4.0</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Reuse by Others</td>
+                                                <td>Requires permission</td>
+                                                <td>Free with attribution</td>
+                                            </tr>
+                                            <tr>
+                                                <td>Author Reuse</td>
+                                                <td>Allowed with citation</td>
+                                                <td>Unrestricted</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <p>All authors must sign our publication agreement before final acceptance.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Still Have Questions? -->
+                <div class="card mt-5 shadow-sm border-0 bg-light">
+                    <div class="card-body text-center p-4">
+                        <h4 class="card-title mb-3">Still have questions?</h4>
+                        <p class="card-text mb-4">Our editorial team is happy to help with any additional questions about JETCET.</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="contact.php" class="btn btn-primary px-4">
+                                <i class="fas fa-envelope me-2"></i>Contact Us
+                            </a>
+                            <a href="author.html" class="btn btn-outline-primary px-4">
+                                <i class="fas fa-file-alt me-2"></i>Author Guidelines
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+   
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

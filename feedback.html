@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - AIMS Publications</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            line-height: 1.6;
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: rgba(255,255,255,0.1);
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo svg {
+            height: 60px;
+            vertical-align: middle;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+        }
+
+        .icons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .icons > * {
+            color: rgb(164, 206, 26);
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .icons > *:hover {
+            background: rgba(46, 204, 113, 0.3);
+            color: #2ecc71;
+            transform: translateY(-2px);
+        }
+
+        .header-2 {
+            background: rgba(0,0,0,0.1);
+            padding: 0.5rem 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            padding: 15px;
+            flex-wrap: wrap;
+        }
+
+        .navbar a {
+            color: rgb(116, 179, 23);
+            text-decoration: none;
+            padding: 0.6rem 1rem;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            position: relative;
+            overflow: hidden;
+            font-size: 0.9rem;
+        }
+
+        .navbar a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .navbar a:hover::before {
+            left: 100%;
+        }
+
+        .navbar a:hover {
+            background: rgba(46, 204, 113, 0.2);
+            color: #2ecc71;
+            transform: translateY(-2px);
+        }
+
+        /* Bottom Navbar */
+        .bottom-navbar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #27ae60;
+            padding: 1rem;
+            justify-content: space-around;
+            z-index: 1000;
+        }
+
+        .bottom-navbar a {
+            color: white;
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+
+        /* Feedback Form Section */
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #1e8449;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .col-25 {
+            flex: 1 1 25%;
+            min-width: 120px;
+            margin-top: 6px;
+        }
+
+        .col-75 {
+            flex: 1 1 65%;
+            min-width: 200px;
+            margin-top: 6px;
+        }
+
+        label {
+            display: block;
+            padding: 12px 0;
+            color: #333;
+            font-weight: 500;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background: #f9f9f9;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #27ae60;
+            outline: none;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        input[type="submit"] {
+            background: #27ae60;
+            color: white;
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            float: right;
+            transition: background 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background: #1e8449;
+        }
+
+        /* Message Styles */
+        .message {
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        /* Footer Section */
+        .footer {
+            background: #333;
+            color: white;
+            padding: 2rem 5%;
+        }
+
+        .footer .box-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer .box h3 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer .box a {
+            display: block;
+            color: #ddd;
+            margin-bottom: 0.5rem;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer .box a:hover {
+            color: #2ecc71;
+        }
+
+        .footer .map {
+            width: 100%;
+            max-height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* Mobile Responsive Styles */
+        @media (max-width: 768px) {
+            .header-1 {
+                padding: 1rem 3%;
+            }
+
+            .logo svg {
+                height: 50px;
+            }
+
+            .icons > * {
+                font-size: 1rem;
+            }
+
+            .navbar {
+                display: none;
+            }
+
+            .bottom-navbar {
+                display: flex;
+            }
+
+            .container {
+                padding: 1.5rem;
+            }
+
+            .row {
+                flex-direction: column;
+            }
+
+            .col-25, .col-75 {
+                flex: 1 1 100%;
+                min-width: 100%;
+            }
+
+            input[type="submit"] {
+                width: 100%;
+                float: none;
+            }
+
+            .container h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 1rem;
+            }
+
+            input[type="text"],
+            input[type="email"],
+            select,
+            textarea {
+                padding: 10px;
+            }
+
+            label {
+                padding: 8px 0;
+            }
+
+            .message {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-1">
+            <a href="index.php" class="logo">
+                <svg width="280" height="70" viewBox="0 0 280 70" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="35" cy="35" r="32" fill="url(#bgGradient)" opacity="0.1"/>
+                    <circle cx="35" cy="35" r="28" fill="url(#logoGradient)" stroke="url(#strokeGradient)" stroke-width="2"/>
+                    <path d="M15 25 L25 20 L25 50 L15 45 Z" fill="url(#pageGradient1)" opacity="0.8"/>
+                    <path d="M25 20 L35 25 L35 55 L25 50 Z" fill="url(#pageGradient2)"/>
+                    <path d="M35 25 L45 20 L45 50 L35 55 Z" fill="url(#pageGradient3)"/>
+                    <path d="M45 20 L55 25 L55 45 L45 50 Z" fill="url(#pageGradient1)" opacity="0.8"/>
+                    <line x1="20" y1="30" x2="20" y2="40" stroke="#fff" stroke-width="1" opacity="0.6"/>
+                    <line x1="30" y1="32" x2="30" y2="42" stroke="#fff" stroke-width="1" opacity="0.8"/>
+                    <line x1="40" y1="30" x2="40" y2="42" stroke="#fff" stroke-width="1" opacity="0.8"/>
+                    <line x1="50" y1="32" x2="50" y2="40" stroke="#fff" stroke-width="1" opacity="0.6"/>
+                    <text x="80" y="30" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#1e8449">AIMS</text>
+                    <text x="80" y="50" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#1e8449">PUBLICATIONS</text>
+                    <circle cx="75" cy="15" r="2" fill="#2ecc71" opacity="0.6"/>
+                    <circle cx="85" cy="12" r="1.5" fill="#27ae60" opacity="0.5"/>
+                    <circle cx="95" cy="15" r="1" fill="#16a085" opacity="0.6"/>
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#2ecc71;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#27ae60;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1e8449;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ecf0f1;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#bdc3c7;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="strokeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ecf0f1;stop-opacity:0.8" />
+                            <stop offset="100%" style="stop-color:#95a5a6;stop-opacity:0.4" />
+                        </linearGradient>
+                        <linearGradient id="pageGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#ecf0f1;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#bdc3c7;stop-opacity:0.8" />
+                        </linearGradient>
+                        <linearGradient id="pageGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ecf0f1;stop-opacity:0.9" />
+                        </linearGradient>
+                        <linearGradient id="pageGradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#ecf0f1;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#d5dbdb;stop-opacity:0.8" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </a>
+            <!-- <div class="icons">
+                <div id="search-btn" class="fas fa-search"></div>
+                <a href="cart.php" class="fas fa-shopping-cart"></a>
+                <?php
+                session_start();
+                if (isset($_SESSION['user_id'])): ?>
+                    <a href="profile.php" class="fas fa-user-circle" title="User Profile">
+                        <?php echo isset($_SESSION['username']) ? htmlspecialchars($_SESSION['username']) : 'Profile'; ?>
+                    </a>
+                    <a href="logout.php" class="fas fa-sign-out-alt" title="Logout">Logout</a>
+                <?php else: ?>
+                    <a href="login.html" class="fas fa-user" id="login-btn">Login</a>
+                <?php endif; ?>
+            </div> -->
+        </div>
+        <div class="header-2">
+            <nav class="navbar">
+                <a href="index.php">Home</a>
+                <a href="ebook.html">E-Book Reader</a>
+                <a href="index.php#featured">Category</a>
+                <a href="index.php#reviews">Reviews</a>
+                <a href="error.html">Journal</a>
+                <a href="contact.php">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bottom Navbar -->
+    <nav class="bottom-navbar">
+        <a href="index.php#home" class="fas fa-home"></a>
+        <a href="ebook.html" class="fas fa-list"></a>
+        <a href="index.php#arrivals" class="fas fa-tags"></a>
+        <a href="index.php#reviews" class="fas fa-comments"></a>
+        <a href="feedback.html" class="fas fa-comment-dots"></a>
+    </nav>
+
+    <!-- Feedback Form Section -->
+    <div class="container">
+        <h2>Feedback Form</h2>
+        <!-- Display success/error messages -->
+        <div id="messageDiv" class="message" style="display: none;"></div>
+        <form id="feedbackForm" action="process_feedback.php" method="POST">
+            <div class="row">
+                <div class="col-25">
+                    <label for="fname">First Name</label>
+                </div>
+                <div class="col-75">
+                    <input type="text" id="fname" name="first_name" placeholder="Your first name..." required>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-25">
+                    <label for="lname">Last Name</label>
+                </div>
+                <div class="col-75">
+                    <input type="text" id="lname" name="last_name" placeholder="Your last name..." required>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-25">
+                    <label for="email">Email</label>
+                </div>
+                <div class="col-75">
+                    <input type="email" id="email" name="mailid" placeholder="Your email address..." required>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-25">
+                    <label for="country">Country</label>
+                </div>
+                <div class="col-75">
+                    <select id="country" name="country" required>
+                        <option value="">Select Country</option>
+                        <option value="usa">USA</option>
+                        <option value="india">India</option>
+                        <option value="singapore">Singapore</option>
+                        <option value="malaysia">Malaysia</option>
+                        <option value="china">China</option>
+                        <option value="uk">UK</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-25">
+                    <label for="subject">Feedback</label>
+                </div>
+                <div class="col-75">
+                    <textarea id="subject" name="subject" placeholder="Write your feedback..." required></textarea>
+                </div>
+            </div>
+            <div class="row">
+                <input type="submit" value="Submit">
+            </div>
+        </form>
+    </div>
+
+    <!-- Footer Section -->
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>our locations</h3>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> India </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> USA </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> Malaysia </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> Singapore </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> UK </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> China </a>
+            </div>
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="index.php"> <i class="fas fa-arrow-right"></i> home </a>
+                <a href="ebook.html"> <i class="fas fa-arrow-right"></i> E-Book Reader </a>
+                <a href="index.php#featured"> <i class="fas fa-arrow-right"></i> Category </a>
+                <a href="index.php#reviews"> <i class="fas fa-arrow-right"></i> reviews </a>
+                <a href="error.html"> <i class="fas fa-arrow-right"></i> journal </a>
+                <a href="feedback.html"> <i class="fas fa-arrow-right"></i> feedback </a>
+            </div>
+            <div class="box">
+                <h3>extra links</h3>
+                <a href="#"> <i class="fas fa-arrow-right"></i> account info </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> ordered items </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> privacy policy </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> payment method </a>
+                <a href="#"> <i class="fas fa-arrow-right"></i> our services </a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"> <i class="fas fa-phone"></i> +91 9715778831 </a>
+                <a href="#"> <i class="fas fa-phone"></i> +91 8940193275 </a>
+                <a href="#"> <i class="fas fa-envelope"></i> soorya971577@gmail.com </a>
+                <a href="#"> <i class="fas fa-envelope"></i> aimspublications@gmail.com </a>
+                <img src="image/worldmap.png" class="map" alt="World Map">
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for navbar links
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.navbar a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+
+        // Check for success/error messages in URL parameters
+        window.addEventListener('DOMContentLoaded', function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const status = urlParams.get('status');
+            const message = urlParams.get('message');
+
+            if (status && message) {
+                const messageDiv = document.getElementById('messageDiv');
+                messageDiv.className = 'message ' + status;
+                messageDiv.textContent = decodeURIComponent(message);
+                messageDiv.style.display = 'block';
+
+                // Clear the URL parameters
+                window.history.replaceState({}, document.title, window.location.pathname);
+
+                // Hide message after 5 seconds
+                setTimeout(function () {
+                    messageDiv.style.display = 'none';
+                }, 5000);
+            }
+        });
+
+        // Form submission handling
+        document.getElementById("feedbackForm").addEventListener("submit", function (event) {
+            if (!this.checkValidity()) {
+                event.preventDefault();
+                this.reportValidity();
+            }
+        });
+    </script>
+</body>
+</html>

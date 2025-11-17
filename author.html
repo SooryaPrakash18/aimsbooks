@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructions for Authors - International Journal of Computer & Communication Engineering</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .navbar {
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .header-section {
+            background: linear-gradient(135deg, #1a3c6e 0%, #0056b3 100%);
+            padding: 3rem 0;
+            position: relative;
+        }
+
+        .header-section::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 50"><path fill="%23ffffff" d="M0,0L48,5.3C96,11,192,21,288,26.7C384,32,480,32,576,26.7C672,21,768,11,864,10.7C960,11,1056,21,1152,26.7C1248,32,1344,32,1392,32L1440,32L1440,50L1392,50C1344,50,1248,50,1152,50C1056,50,960,50,864,50C768,50,672,50,576,50C480,50,384,50,288,50C192,50,96,50,48,50L0,50Z"></path></svg>');
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-weight: 600;
+            color: #0d4e92;
+        }
+
+        .section-title {
+            border-bottom: 2px solid #0d4e92;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background-color: #f8a100;
+        }
+
+        .card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            margin-bottom: 20px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background-color: #0d4e92;
+            color: white;
+            font-weight: 600;
+        }
+
+        .list-group-item {
+            border-left: none;
+            border-right: none;
+        }
+
+        .badge-primary {
+            background-color: #0d4e92;
+        }
+
+        .highlight-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #0d4e92;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .step-item {
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .step-number {
+            background-color: #0d4e92;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex-grow: 1;
+        }
+
+        .btn-primary {
+            background-color: #0d4e92;
+            border-color: #0d4e92;
+        }
+
+        .btn-primary:hover {
+            background-color: #0a3d74;
+            border-color: #0a3d74;
+        }
+
+        footer {
+            background-color: #1a3c6e;
+            color: white;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #0d4e92;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+        }
+
+        .table th {
+            background-color: #e9ecef;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: #e7f1ff;
+            color: #0d4e92;
+        }
+
+        .process-flow {
+            position: relative;
+            padding-left: 50px;
+        }
+
+        .process-flow::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #dee2e6;
+        }
+
+        .process-step {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .process-step::before {
+            content: '';
+            position: absolute;
+            left: -50px;
+            top: 0;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #0d4e92;
+            z-index: 1;
+        }
+
+        .icon-circle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #e7f1ff;
+            color: #0d4e92;
+            margin-bottom: 15px;
+        }
+
+        .note-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .important-box {
+            background-color: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">JECET</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="website.html"><i class="fas fa-home me-1"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html"><i class="fas fa-info-circle me-1"></i> About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="board.html"><i class="fas fa-users me-1"></i> Editorial Board</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="author.html" aria-current="page"><i class="fas fa-file-alt me-1"></i> For
+                            Authors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="issue.html"><i class="fas fa-book-open me-1"></i> Current Issue</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="archieve.html"><i class="fas fa-archive me-1"></i> Archive</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i> Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header-section text-white text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Instructions for Authors</h1>
+            <p class="lead mb-4">Guidelines for manuscript preparation and submission to the International Journal of
+                Computer & Communication Engineering</p>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-3">
+                    <div class="d-grid">
+                        <a href="#" class="btn btn-light btn-lg"><i class="fas fa-file-download me-2"></i>Download
+                            Template</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="d-grid">
+                        <a href="#" class="btn btn-warning btn-lg"><i class="fas fa-paper-plane me-2"></i>Submit
+                            Manuscript</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container py-5">
+        <!-- Table of Contents -->
+        <div class="row mb-5">
+            <div class="col-lg-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="mb-0"><i class="fas fa-list me-2"></i>Table of Contents</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#scope" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Aims and Scope</a></li>
+                                    <li class="mb-2"><a href="#submission" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Submission Guidelines</a></li>
+                                    <li class="mb-2"><a href="#preparation" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Manuscript Preparation</a></li>
+                                    <li class="mb-2"><a href="#structure" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Article Structure</a></li>
+                                    <li class="mb-2"><a href="#formatting" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Formatting Requirements</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><a href="#figures" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Figures and Tables</a></li>
+                                    <li class="mb-2"><a href="#references" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>References</a></li>
+                                    <li class="mb-2"><a href="#review" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Review Process</a></li>
+                                    <li class="mb-2"><a href="#publication" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Publication Ethics</a></li>
+                                    <li class="mb-2"><a href="#fees" class="text-decoration-none"><i
+                                                class="fas fa-angle-right me-2"></i>Publication Fees</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Aims and Scope -->
+        <section id="scope" class="mb-5">
+            <h2 class="section-title">Aims and Scope</h2>
+            <p>The <strong>International Journal of Computer & Communication Engineering (IJCCE)</strong> is a
+                peer-reviewed, open-access journal that publishes original research articles, review papers, case
+                studies, and short communications in all areas of computer science and communication engineering. The
+                journal aims to provide an international forum for researchers, engineers, and practitioners to share
+                their latest findings and innovations.</p>
+
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-laptop-code me-2"></i>Computer Engineering</h5>
+                            <ul>
+                                <li>Artificial Intelligence and Machine Learning</li>
+                                <li>Computer Architecture and Systems</li>
+                                <li>Software Engineering and Development</li>
+                                <li>Database Systems and Data Engineering</li>
+                                <li>Computer Vision and Image Processing</li>
+                                <li>Information Security and Cryptography</li>
+                                <li>Cloud Computing and Distributed Systems</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title"><i class="fas fa-broadcast-tower me-2"></i>Communication Engineering
+                            </h5>
+                            <ul>
+                                <li>Wireless Communication and Networks</li>
+                                <li>Signal Processing and Coding</li>
+                                <li>Antenna Design and Propagation</li>
+                                <li>IoT and Sensor Networks</li>
+                                <li>5G and Beyond Technologies</li>
+                                <li>Optical Communications</li>
+                                <li>Network Security and Management</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Submission Guidelines -->
+        <section id="submission" class="mb-5">
+            <h2 class="section-title">Submission Guidelines</h2>
+
+            <div class="highlight-box mb-4">
+                <h5><i class="fas fa-exclamation-circle me-2"></i>Important Notes</h5>
+                <ul class="mb-0">
+                    <li>Manuscripts must be original and not previously published or under consideration for publication
+                        elsewhere.</li>
+                    <li>All submissions are subject to plagiarism check using a specialized software.</li>
+                    <li>Authors must disclose any conflicts of interest.</li>
+                </ul>
+            </div>
+
+            <p>Authors are invited to submit their manuscripts through our online submission system. Please follow these
+                steps to ensure a smooth submission process:</p>
+
+            <div class="process-flow">
+                <div class="process-step">
+                    <h5>Register/Login to Submission System</h5>
+                    <p>Before submitting your manuscript, create an account on our online submission platform or log in
+                        if you already have one.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Prepare Your Manuscript</h5>
+                    <p>Format your manuscript according to the journal's guidelines. Make sure all required sections are
+                        included, and the manuscript adheres to the formatting requirements.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Prepare Supporting Documents</h5>
+                    <p>Have ready a cover letter, author declaration form, and any other required documents.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Submit Manuscript</h5>
+                    <p>Fill out the submission form, upload your manuscript and supporting documents, and submit.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Track Submission</h5>
+                    <p>After submission, you can track the status of your manuscript through the online system.</p>
+                </div>
+            </div>
+
+            <div class="d-grid gap-2 col-md-6 mx-auto mt-4">
+                <a href="#" class="btn btn-primary btn-lg"><i class="fas fa-paper-plane me-2"></i>Submit Your
+                    Manuscript</a>
+            </div>
+        </section>
+
+        <!-- Manuscript Preparation -->
+        <section id="preparation" class="mb-5">
+            <h2 class="section-title">Manuscript Preparation</h2>
+
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <div class="icon-circle mb-3">
+                            <i class="fas fa-file-alt fa-2x"></i>
+                        </div>
+                        <h5>File Format</h5>
+                        <p>MS Word (.doc, .docx) or LaTeX (with PDF). For initial review, PDF files are acceptable.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <div class="icon-circle mb-3">
+                            <i class="fas fa-language fa-2x"></i>
+                        </div>
+                        <h5>Language</h5>
+                        <p>All manuscripts must be written in clear, grammatically correct English (American or British,
+                            but be consistent).</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <div class="icon-circle mb-3">
+                            <i class="fas fa-ruler fa-2x"></i>
+                        </div>
+                        <h5>Length</h5>
+                        <p>Original articles: 6-12 journal pages.<br>Review papers: 10-20 journal pages.<br>Short
+                            communications: 3-5 journal pages.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">Template and Style Guide</h5>
+                </div>
+                <div class="card-body">
+                    <p>To ensure consistency and facilitate the review process, authors are strongly recommended to use
+                        the journal's template:</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="d-grid">
+                                <a href="#" class="btn btn-outline-primary"><i
+                                        class="fas fa-file-word me-2"></i>Download Word Template</a>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-grid">
+                                <a href="#" class="btn btn-outline-primary"><i
+                                        class="fas fa-file-code me-2"></i>Download LaTeX Template</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="note-box">
+                <h5><i class="fas fa-info-circle me-2"></i>Note</h5>
+                <p class="mb-0">Authors whose native language is not English are encouraged to have their manuscripts
+                    checked by a native English speaker or use professional English language editing services before
+                    submission.</p>
+            </div>
+        </section>
+
+        <!-- Article Structure -->
+        <section id="structure" class="mb-5">
+            <h2 class="section-title">Article Structure</h2>
+
+            <p>A typical research article should contain the following sections in the order mentioned:</p>
+
+            <div class="accordion" id="accordionStructure">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTitle">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTitle" aria-expanded="true" aria-controls="collapseTitle">
+                            Title Page
+                        </button>
+                    </h2>
+                    <div id="collapseTitle" class="accordion-collapse collapse show" aria-labelledby="headingTitle"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <p>The title page should include:</p>
+                            <ul>
+                                <li><strong>Title:</strong> Concise and informative, maximum 15 words.</li>
+                                <li><strong>Author names and affiliations:</strong> Provide full names, affiliation
+                                    addresses (department, institution, city, country) of all authors.</li>
+                                <li><strong>Corresponding author:</strong> Clearly indicate who will handle
+                                    correspondence at all stages of the review process and publication. Ensure phone
+                                    numbers and email address are provided.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingAbstract">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseAbstract" aria-expanded="false" aria-controls="collapseAbstract">
+                            Abstract and Keywords
+                        </button>
+                    </h2>
+                    <div id="collapseAbstract" class="accordion-collapse collapse" aria-labelledby="headingAbstract"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <ul>
+                                <li><strong>Abstract:</strong> A concise and factual abstract (150-250 words) that
+                                    states the purpose of the research, principal results, and major conclusions. It
+                                    should be able to stand alone without reference to the text.</li>
+                                <li><strong>Keywords:</strong> Provide 4-6 keywords that capture the main topics of the
+                                    paper. Avoid general and plural terms and multiple concepts.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingIntro">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseIntro" aria-expanded="false" aria-controls="collapseIntro">
+                            Introduction
+                        </button>
+                    </h2>
+                    <div id="collapseIntro" class="accordion-collapse collapse" aria-labelledby="headingIntro"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <p>State the objectives of the work and provide adequate background information. Avoid a
+                                detailed literature review or a summary of the results.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingMaterials">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseMaterials" aria-expanded="false" aria-controls="collapseMaterials">
+                            Materials and Methods
+                        </button>
+                    </h2>
+                    <div id="collapseMaterials" class="accordion-collapse collapse" aria-labelledby="headingMaterials"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <p>Provide sufficient detail to allow the work to be reproduced. Methods already published
+                                should be indicated by a reference; only relevant modifications should be described.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingResults">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseResults" aria-expanded="false" aria-controls="collapseResults">
+                            Results
+                        </button>
+                    </h2>
+                    <div id="collapseResults" class="accordion-collapse collapse" aria-labelledby="headingResults"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <p>Present your results in a logical sequence. Use tables and figures where necessary to
+                                enhance clarity. Avoid repeating in the text data that are already presented in tables
+                                or figures.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingDiscussion">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseDiscussion" aria-expanded="false"
+                            aria-controls="collapseDiscussion">
+                            Discussion
+                        </button>
+                    </h2>
+                    <div id="collapseDiscussion" class="accordion-collapse collapse" aria-labelledby="headingDiscussion"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <p>Interpret the results in light of previous research and highlight the significance of
+                                your findings. Avoid extensive citations and discussion of published literature.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingConclusion">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseConclusion" aria-expanded="false"
+                            aria-controls="collapseConclusion">
+                            Conclusion
+                        </button>
+                    </h2>
+                    <div id="collapseConclusion" class="accordion-collapse collapse" aria-labelledby="headingConclusion"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <p>Summarize the main findings and their implications. Suggest future research directions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOthers">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOthers" aria-expanded="false" aria-controls="collapseOthers">
+                            Additional Sections
+                        </button>
+                    </h2>
+                    <div id="collapseOthers" class="accordion-collapse collapse" aria-labelledby="headingOthers"
+                        data-bs-parent="#accordionStructure">
+                        <div class="accordion-body">
+                            <ul>
+                                <li><strong>Acknowledgments:</strong> Acknowledge funding sources and individuals who
+                                    provided assistance but are not co-authors.</li>
+                                <li><strong>Author Contributions:</strong> Specify the contribution of each author to
+                                    the work.</li>
+                                <li><strong>Conflicts of Interest:</strong> Declare any conflicts of interest.</li>
+                                <li><strong>Appendices:</strong> If necessary, include supplementary material.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formatting Requirements -->
+        <section id="formatting" class="mb-5">
+            <h2 class="section-title">Formatting Requirements</h2>
+
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h5 class="mb-0">Text Formatting</h5>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><strong>Font:</strong> Times New Roman, 12 pt</li>
+                            <li class="list-group-item"><strong>Line spacing:</strong> 1.5 lines</li>
+                            <li class="list-group-item"><strong>Margins:</strong> 2.5 cm (1 inch) on all sides</li>
+                            <li class="list-group-item"><strong>Page numbers:</strong> Bottom center of each page</li>
+                            <li class="list-group-item"><strong>Paragraphs:</strong> Justified alignment with first line
+                                indented</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h5 class="mb-0">Headings and Sections</h5>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><strong>Section headings:</strong> Bold, 14 pt, numbered (1, 2,
+                                3, etc.)</li>
+                            <li class="list-group-item"><strong>Subsection headings:</strong> Bold, 12 pt, numbered
+                                (1.1, 1.2, etc.)</li>
+                            <li class="list-group-item"><strong>Sub-subsection headings:</strong> Italic, 12 pt, numbered
+                                (1.1.1, 1.1.2, etc.)</li>
+                            <li class="list-group-item"><strong>Paragraph headings:</strong> Bold, run-in with text</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">Units and Notation</h5>
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Use SI units throughout the manuscript</li>
+                        <li>Abbreviations should be defined at first mention</li>
+                        <li>Mathematical equations should be numbered consecutively</li>
+                        <li>Variables should be in italics</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Figures and Tables -->
+        <section id="figures" class="mb-5">
+            <h2 class="section-title">Figures and Tables</h2>
+
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h5 class="mb-0">Figures</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Submit figures in high resolution (minimum 300 dpi)</li>
+                                <li>Preferred formats: EPS, TIFF, JPEG, PNG</li>
+                                <li>Figures should be numbered consecutively (Fig. 1, Fig. 2, etc.)</li>
+                                <li>Include captions below figures</li>
+                                <li>Ensure all text in figures is legible</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h5 class="mb-0">Tables</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Tables should be created using the table function in Word</li>
+                                <li>Number tables consecutively (Table 1, Table 2, etc.)</li>
+                                <li>Include captions above tables</li>
+                                <li>Use horizontal lines only</li>
+                                <li>Provide footnotes below tables if needed</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="important-box">
+                <h5><i class="fas fa-exclamation-triangle me-2"></i>Important</h5>
+                <p class="mb-0">All figures and tables must be cited in the text in numerical order. Ensure you have
+                    obtained permission for any copyrighted material you wish to include.</p>
+            </div>
+        </section>
+
+        <!-- References -->
+        <section id="references" class="mb-5">
+            <h2 class="section-title">References</h2>
+
+            <p>The journal uses the <strong>IEEE reference style</strong>. References should be numbered in the order they
+                appear in the text, with numbers in square brackets [1]. At the end of the article, the full list of
+                references should follow the order in which they are cited in the text.</p>
+
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">Reference Examples</h5>
+                </div>
+                <div class="card-body">
+                    <h6>Journal Article:</h6>
+                    <p>[1] A. Author, B. Author, and C. Author, "Title of paper," <em>Title of Journal</em>, vol. x, no.
+                        x, pp. xxx-xxx, Month year.</p>
+
+                    <h6 class="mt-3">Book:</h6>
+                    <p>[2] A. Author, <em>Title of Book</em>, xth ed. City of Publisher, Country: Publisher, year.</p>
+
+                    <h6 class="mt-3">Conference Paper:</h6>
+                    <p>[3] A. Author, B. Author, and C. Author, "Title of paper," in <em>Title of Conference</em>, City,
+                        Country, year, pp. xxx-xxx.</p>
+
+                    <h6 class="mt-3">Website:</h6>
+                    <p>[4] Organization, "Title of webpage," <em>Website Name</em>. [Online]. Available: URL. [Accessed:
+                        Month. Day, Year].</p>
+                </div>
+            </div>
+
+            <div class="note-box">
+                <h5><i class="fas fa-info-circle me-2"></i>Note</h5>
+                <p class="mb-0">Authors are responsible for the accuracy of references. We recommend using reference
+                    management software (EndNote, Mendeley, Zotero) to format references in IEEE style.</p>
+            </div>
+        </section>
+
+        <!-- Review Process -->
+        <section id="review" class="mb-5">
+            <h2 class="section-title">Review Process</h2>
+
+            <p>All manuscripts undergo a rigorous peer-review process to ensure the highest quality of published
+                research. The review process typically takes 4-8 weeks.</p>
+
+            <div class="process-flow">
+                <div class="process-step">
+                    <h5>Initial Screening</h5>
+                    <p>The editorial office checks the manuscript for completeness, formatting, and scope. Manuscripts
+                        that fail to meet basic requirements may be returned to authors without review.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Peer Review</h5>
+                    <p>Eligible manuscripts are assigned to at least two independent experts in the field for double-blind
+                        peer review. Both reviewers and authors remain anonymous.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Editor Decision</h5>
+                    <p>Based on reviewer recommendations, the editor makes one of the following decisions: Accept, Minor
+                        Revision, Major Revision, or Reject.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Revision</h5>
+                    <p>If revision is requested, authors should submit the revised manuscript along with a point-by-point
+                        response to reviewers' comments within the specified timeframe.</p>
+                </div>
+
+                <div class="process-step">
+                    <h5>Final Decision</h5>
+                    <p>The editor makes a final decision based on the revised manuscript and reviewers' feedback.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box mt-4">
+                <h5><i class="fas fa-clock me-2"></i>Review Timeline</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>Stage</th>
+                                <th>Typical Duration</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Initial screening</td>
+                                <td>1-3 days</td>
+                            </tr>
+                            <tr>
+                                <td>Peer review</td>
+                                <td>3-6 weeks</td>
+                            </tr>
+                            <tr>
+                                <td>Author revision</td>
+                                <td>2-4 weeks</td>
+                            </tr>
+                            <tr>
+                                <td>Final decision</td>
+                                <td>1-2 weeks</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publication Ethics -->
+        <section id="publication" class="mb-5">
+            <h2 class="section-title">Publication Ethics</h2>
+
+            <p>The IJCCE adheres to the highest standards of publication ethics and takes all possible measures against
+                publication malpractice. We follow the guidelines set by the Committee on Publication Ethics (COPE).</p>
+
+            <div class="row mt-4">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h5 class="mb-0">Author Responsibilities</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Originality and plagiarism-free work</li>
+                                <li>Accurate representation of research data</li>
+                                <li>Proper acknowledgment of others' work</li>
+                                <li>Disclosure of conflicts of interest</li>
+                                <li>Reporting errors in published works</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h5 class="mb-0">Editorial Responsibilities</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Fair and unbiased review process</li>
+                                <li>Confidentiality of submitted works</li>
+                                <li>Disclosure of conflicts of interest</li>
+                                <li>Publication decisions based on academic merit</li>
+                                <li>Willingness to publish corrections and retractions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="important-box">
+                <h5><i class="fas fa-exclamation-triangle me-2"></i>Plagiarism Policy</h5>
+                <p class="mb-0">All submitted manuscripts are screened for plagiarism using Turnitin software. Manuscripts
+                    with significant overlap with previously published works will be rejected. The journal maintains a
+                    zero-tolerance policy towards plagiarism in any form.</p>
+            </div>
+        </section>
+
+        <!-- Publication Fees -->
+        <section id="fees" class="mb-5">
+            <h2 class="section-title">Publication Fees</h2>
+
+            <p>The IJCCE is an open-access journal that provides free access to all published articles. To cover
+                publication costs, the journal charges the following article processing fees:</p>
+
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0">Fee Structure</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Article Type</th>
+                                    <th>Fee (USD)</th>
+                                    <th>In Indian Rupees(₹)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Regular Research Article</td>
+                                    <td>$150</td>
+                                    <td>₹300</td>
+                                </tr>
+                                <tr>
+                                    <td>Review Article</td>
+                                    <td>$100</td>
+                                    <td>₹200</td>
+                                </tr>
+                                <tr>
+                                    <td>Short Communication</td>
+                                    <td>$50</td>
+                                    <td>₹100</td>
+                                </tr>
+                                <tr>
+                                    <td>Special Issue Article</td>
+                                    <td>$200</td>
+                                    <td>₹400</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="mb-0">Waiver Policy</h5>
+                        </div>
+                        <div class="card-body">
+                            <p>Fee waivers or discounts may be available for authors from low-income countries or those
+                                facing financial hardship. Requests for waivers should be made during manuscript
+                                submission and will be considered on a case-by-case basis.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="mb-0">Payment Methods</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Credit Card (Visa, MasterCard, American Express)</li>
+                                <li>Bank Transfer</li>
+                                <li>PayPal</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Submission CTA -->
+        <section class="text-center py-5 bg-light rounded-3 mb-5">
+            <h2 class="mb-4">Ready to Submit Your Manuscript?</h2>
+            <p class="lead mb-4">Follow our guidelines and submit your research to the International Journal of Computer
+                & Communication Engineering</p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                <a href="#" class="btn btn-primary btn-lg px-4 gap-3"><i class="fas fa-paper-plane me-2"></i>Submit
+                    Now</a>
+                <a href="#" class="btn btn-outline-secondary btn-lg px-4"><i class="fas fa-question-circle me-2"></i>Ask
+                    a Question</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="text-uppercase mb-4">About JECET</h5>
+                    <p>The International Journal of Computer & Communication Engineering is a peer-reviewed, open-access
+                        journal publishing high-quality research in all areas of computer science and communication
+                        engineering.</p>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="text-uppercase mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="website.html" class="text-white">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-white">About the Journal</a></li>
+                        <li class="mb-2"><a href="board.html" class="text-white">Editorial Board</a></li>
+                        <li class="mb-2"><a href="author.html" class="text-white">Author Guidelines</a></li>
+                        <li class="mb-2"><a href="issue.html" class="text-white">Current Issue</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-uppercase mb-4">Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i> 123 University Avenue, Research City, Country</p>
+                        <p><i class="fas fa-phone me-2"></i> +1 234 567 890</p>
+                        <p><i class="fas fa-envelope me-2"></i> editor@ijcce.org</p>
+                    </address>
+                    <div class="mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+           
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Back to top button
+        const backToTopButton = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('visible');
+            } else {
+                backToTopButton.classList.remove('visible');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
